@@ -1,0 +1,37 @@
+{
+    "_comment": "TheSpoof - Educational Email Spoofing Tool - Example Email Template",
+    "_warning": "FOR EDUCATIONAL AND AUTHORIZED USE ONLY",
+
+    "from_address": "ceo@example-company.com",
+    "from_name": "Jane Doe, CEO",
+
+    "to_addresses": [
+        "recipient@example.com"
+    ],
+    "cc": [
+        "cc-recipient@example.com"
+    ],
+    "bcc": [
+        "hidden-recipient@example.com"
+    ],
+
+    "subject": "Quarterly Review Meeting - Action Required",
+
+    "body_text": "Hi Team,\n\nPlease review the attached quarterly report before our meeting on Friday.\n\nKey points to discuss:\n- Q4 revenue targets\n- New product launch timeline\n- Hiring plan for next quarter\n\nLet me know if you have any questions.\n\nBest regards,\nJane Doe\nCEO, Example Company\nPhone: (555) 123-4567",
+
+    "body_html": "<html><body style='font-family: Arial, sans-serif; color: #333;'><p>Hi Team,</p><p>Please review the attached quarterly report before our meeting on Friday.</p><p><strong>Key points to discuss:</strong></p><ul><li>Q4 revenue targets</li><li>New product launch timeline</li><li>Hiring plan for next quarter</li></ul><p>Let me know if you have any questions.</p><p>Best regards,<br><strong>Jane Doe</strong><br><em>CEO, Example Company</em><br>Phone: (555) 123-4567</p></body></html>",
+
+    "reply_to": "jane.doe@example-company.com",
+    "return_path": "bounce@example-company.com",
+    "priority": 3,
+    "organization": "Example Company Inc.",
+    "x_mailer": "Microsoft Outlook 16.0",
+
+    "custom_headers": {
+        "X-Company-ID": "EXC-2026",
+        "X-Originating-IP": "192.168.1.100"
+    },
+
+    "attachments": [],
+    "message_id": ""
+}

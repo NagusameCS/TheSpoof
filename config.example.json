@@ -1,0 +1,11 @@
+{
+    "smtp_host": "smtp.example.com",
+    "smtp_port": 587,
+    "smtp_username": "your-username@example.com",
+    "smtp_password": "your-app-password",
+    "use_ssl": false,
+    "use_starttls": true,
+    "skip_ssl_verify": false,
+    "timeout": 30,
+    "verbose": false
+}
